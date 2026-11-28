@@ -160,3 +160,7 @@ h3 { font-size: 1.25rem; }
 .language-control { display: flex; align-items: center; gap: 8px; }
 .language-control select { min-height: 48px; border: 1px solid white; border-radius: 8px; background: var(--green); color: white; padding: 8px; }
 @media (max-width: 640px) { .language-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+
+.social-links { display: flex; gap: 16px; }
+.social-links img { transition: opacity .2s; }
+.social-links a:hover img { opacity: .7; }
